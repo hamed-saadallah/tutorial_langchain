@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LangChain Chat</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <!-- Chat Container -->
+        <div class="container">
+            <div class="header">
+                <h1>LangChain Chat</h1>
+                <p>Powered by Mistral AI</p>
+            </div>
+
+            <div class="chat-area" id="chatArea">
+                <div class="welcome-message">
+                    <h2>Welcome to LangChain Chat</h2>
+                    <p>Ask me anything about LangChain or any other topic!</p>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input 
+                    type="text" 
+                    id="userInput" 
+                    placeholder="Type your message..." 
+                    autocomplete="off"
+                >
+                <button id="sendBtn">Send</button>
+            </div>
+        </div>
+
+        <!-- Logs Panel -->
+        <div class="logs-panel">
+            <div class="logs-header">
+                <span>Backend Logs</span>
+                <button id="clearLogsBtn">Clear</button>
+            </div>
+            <div class="logs-content" id="logsContent">
+                <div class="logs-empty">Waiting for logs...</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module">
+        import { initializeApp } from './js/app.js';
+        document.addEventListener('DOMContentLoaded', initializeApp);
+    </script>
+</body>
+</html>

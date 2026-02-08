@@ -1,0 +1,25 @@
+{
+  "name": "langchain-chat",
+  "version": "1.0.0",
+  "description": "Full-stack LangChain Chat Application with Mistral AI",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "install": "npm install && cd backend && npm install",
+    "setup": "npm install && cd backend && npm install && echo 'Setup complete! Run npm start to begin.'"
+  },
+  "directories": {
+    "backend": "./backend",
+    "frontend": "./frontend"
+  },
+  "keywords": [
+    "langchain",
+    "mistral",
+    "ai",
+    "chat",
+    "express",
+    "nodejs"
+  ]
+}
